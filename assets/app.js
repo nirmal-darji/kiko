@@ -236,21 +236,8 @@
     const form = document.getElementById("demoForm");
     const copyBtn = document.getElementById("copyRequestBtn");
     const statusEl = document.getElementById("formStatus");
-    const directWaLink = document.getElementById("directWaLink");
     const configuredNum =
       (window.KIKO_CONFIG?.whatsappNumber || DEFAULT_WHATSAPP).replace(/[^\d]/g, "") || DEFAULT_WHATSAPP;
-
-    if (directWaLink && configuredNum) {
-      const quickMsg = encodeURIComponent(
-        "Hello! I saw the Kiko website and would like a quick 5-minute demo for my pediatric clinic."
-      );
-      const displayNum =
-        configuredNum.length === 12 && configuredNum.startsWith("91")
-          ? `+91 ${configuredNum.slice(2, 7)} ${configuredNum.slice(7)}`
-          : `+${configuredNum}`;
-      directWaLink.href = `https://api.whatsapp.com/send?phone=${configuredNum}&text=${quickMsg}`;
-      directWaLink.textContent = `Chat directly on WhatsApp (${displayNum})`;
-    }
 
     function buildMessage() {
       const doctor = (document.getElementById("reqDoctor")?.value || "").trim() || "Pediatrician";
@@ -274,7 +261,7 @@
       const waUrl = `https://api.whatsapp.com/send?phone=${configuredNum}&text=${encodeURIComponent(msg)}`;
       window.open(waUrl, "_blank", "noopener,noreferrer");
       if (statusEl) {
-        statusEl.textContent = "Opening WhatsApp chat with +91 85110 25128 pre-selected.";
+        statusEl.textContent = "Opening WhatsApp with your 5-minute demo request pre-filled.";
       }
     });
 
