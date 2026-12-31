@@ -364,6 +364,7 @@ img {
 /* Sections */
 .section {
   padding: 68px 0;
+  scroll-margin-top: 84px;
 }
 
 .section-soft {
@@ -1155,8 +1156,14 @@ img {
 
 @media (max-width: 720px) {
   .nav-links,
-  .header-actions .btn-secondary {
+  .header-actions .btn-secondary,
+  .brand-pill {
     display: none;
+  }
+
+  .header-actions .btn-primary {
+    padding: 9px 13px;
+    font-size: 13px;
   }
 
   .mobile-menu-btn {
