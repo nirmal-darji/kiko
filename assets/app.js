@@ -254,12 +254,14 @@
 
     function buildMessage() {
       const doctor = (document.getElementById("reqDoctor")?.value || "").trim() || "Pediatrician";
+      const phone = (document.getElementById("reqPhone")?.value || "").trim() || "Not provided";
       const clinic = (document.getElementById("reqClinic")?.value || "").trim() || "Our Pediatric Clinic";
       const area = (document.getElementById("reqArea")?.value || "").trim() || "Ahmedabad";
       const slot = document.getElementById("reqSlot")?.value || "After Morning OPD (1:30–3:30 PM)";
       return [
         "Hello! I visited the Kiko website and would like a quick 5-minute live demo tailored to our clinic.",
         `• Doctor: ${doctor}`,
+        `• Contact Number: ${phone}`,
         `• Clinic: ${clinic}`,
         `• Area / City: ${area}`,
         `• Preferred Time: ${slot}`,
