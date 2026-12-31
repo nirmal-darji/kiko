@@ -235,6 +235,19 @@
     const form = document.getElementById("demoForm");
     const copyBtn = document.getElementById("copyRequestBtn");
     const statusEl = document.getElementById("formStatus");
+    const directWaWrap = document.getElementById("directWaWrap");
+    const configuredNum = (window.KIKO_CONFIG?.whatsappNumber || "").replace(/[^\d]/g, "");
+
+    if (directWaWrap && configuredNum) {
+      const quickMsg = encodeURIComponent(
+        "Hello! I saw the Kiko website and would like a quick 5-minute demo for my pediatric clinic."
+      );
+      const displayNum =
+        configuredNum.length === 12 && configuredNum.startsWith("91")
+          ? `+91 ${configuredNum.slice(2, 7)} ${configuredNum.slice(7)}`
+          : `+${configuredNum}`;
+      directWaWrap.innerHTML = `Prefer a quick message? <a href="https://wa.me/${configuredNum}?text=${quickMsg}" target="_blank" rel="noopener noreferrer" style="color:var(--brand-700);font-weight:700;text-decoration:underline;">Chat directly on WhatsApp (${displayNum})</a>`;
+    }
 
     function buildMessage() {
       const doctor = (document.getElementById("reqDoctor")?.value || "").trim() || "Pediatrician";
