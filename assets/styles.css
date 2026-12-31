@@ -451,6 +451,76 @@ img {
   color: var(--ink-muted);
 }
 
+/* Zero-Laptop / Paper-First Doctor Comfort Callout */
+.comfort-banner {
+  background: linear-gradient(135deg, var(--brand-50) 0%, #ffffff 55%, #fefce8 100%);
+  border: 1px solid var(--brand-200);
+  border-radius: var(--radius-lg);
+  padding: 34px 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.comfort-head {
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.comfort-head h2 {
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.comfort-head p {
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+.comfort-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.comfort-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comfort-card.comfort-featured {
+  border-color: var(--brand-500);
+  box-shadow: 0 10px 26px -14px rgba(13, 148, 136, 0.4);
+}
+
+.comfort-badge {
+  display: inline-block;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--brand-50);
+  color: var(--brand-700);
+  border: 1px solid var(--brand-200);
+}
+
+.comfort-card h3 {
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.comfort-card p {
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
 /* Interactive Clinic Brand Customizer */
 .sandbox-wrap {
   background: var(--surface);
@@ -1149,7 +1219,8 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
-  .steps-grid {
+  .steps-grid,
+  .comfort-grid {
     grid-template-columns: 1fr;
   }
 }
