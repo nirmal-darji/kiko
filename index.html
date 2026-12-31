@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiko — Pediatric OPD Clinic Desk &amp; Clinic-Branded Parent App</title>
+  <meta
+    name="description"
+    content="Built exclusively for pediatricians &amp; children's hospitals in India. 30-second multilingual Rx, automated IAP vaccine recalls, waiting-room TV queue, and your clinic's own zero-competitor parent app."
+  />
+
+  <!-- Open Graph for clean WhatsApp & social link previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kiko — Your Pediatric Clinic's Own Branded Parent App &amp; OPD Desk" />
+  <meta
+    property="og:description"
+    content="Recover missed IAP vaccine boosters, finish prescriptions in 30 seconds in EN / ગુજરાતી / हिन्दी, and keep 100% of your families loyal with zero competing doctors."
+  />
+  <meta property="og:image" content="https://nirmal-darji.github.io/kiko/assets/screens/poster.png" />
+
+  <!-- Clean inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230d9488'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='34'%3EK%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Kiko Home">
+        <span class="brand-mark">K</span>
+        <span class="brand-name">Kiko</span>
+        <span class="brand-pill">For Pediatricians</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#roi">Doctor ROI</a>
+        <a href="#preview">Live Preview</a>
+        <a href="#tour">Inside Kiko</a>
+        <a href="#compare">Why Not Marketplaces</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#preview" class="btn btn-secondary">Preview Your Clinic</a>
+        <a href="#book-demo" class="btn btn-primary">Book 5-Min Demo</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Built Exclusively for Pediatricians &amp; Children's Hospitals
+          </div>
+          <h1>
+            Your Clinic’s Own Branded <span class="highlight">Parent App</span> &amp; 30-Second Pediatric OPD Desk.
+          </h1>
+          <p class="hero-sub">
+            Zero marketplace. Zero competing doctors. Recover missed IAP vaccine boosters on WhatsApp, print
+            multilingual English / ગુજરાતી / हिन्दी prescriptions in seconds, and keep 100% of your families loyal
+            to your clinic.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#preview" class="btn btn-primary btn-lg">Try Live With Your Clinic Name →</a>
+            <a href="#book-demo" class="btn btn-secondary btn-lg">Book Free 5-Min Demo</a>
+          </div>
+
+          <div class="trust-strip">
+            <span class="trust-item"><span class="trust-check">✓</span> Invite-only parent access</span>
+            <span class="trust-item"><span class="trust-check">✓</span> Zero competitor leakage</span>
+            <span class="trust-item"><span class="trust-check">✓</span> Hosted in India · Strict data isolation</span>
+          </div>
+        </div>
+
+        <!-- Built-in 90-second real product demo video -->
+        <div class="hero-media-card" id="demo-video">
+          <div class="video-shell">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/screens/poster.png"
+              aria-label="90-second Kiko Pediatric OPD and Parent App Demo"
+            >
+              <source src="assets/kiko-demo.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+          <div class="media-caption">
+            <div>
+              <strong>Watch the 90-Second Product Walkthrough</strong><br />
+              Reception, 30s Pediatric Rx, Vaccine Recalls &amp; Branded Parent App
+            </div>
+            <span class="duration-badge">▶ 1m 35s · HD</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Doctor ROI Pillars -->
+    <section class="section section-soft" id="roi">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">Why Pediatricians Switch</div>
+          <h2>Built around a busy pediatrician’s time, revenue &amp; patient loyalty.</h2>
+          <p>
+            Generic hospital software slows OPD down, while marketplace apps show competing doctors right next to
+            your clinic. Kiko does the opposite.
+          </p>
+        </div>
+
+        <div class="roi-grid">
+          <article class="roi-card">
+            <div class="roi-icon">💉</div>
+            <span class="roi-metric">Direct Clinic Revenue</span>
+            <h3>Recover Missed IAP Boosters</h3>
+            <p>
+              Parents forget 18-month, 5-year, and annual flu boosters. Automated WhatsApp recalls under your clinic’s
+              name bring families back reliably every month.
+            </p>
+          </article>
+
+          <article class="roi-card">
+            <div class="roi-icon">⚡</div>
+            <span class="roi-metric">Save 45–60 Mins Daily</span>
+            <h3>30-Second Pediatric Rx</h3>
+            <p>
+              Nurse vitals (Weight, Temp, SpO2) are waiting when the patient enters. Tap 1-click syrup presets and
+              send crystal-clear English, ગુજરાતી, or हिन्दी instructions.
+            </p>
+          </article>
+
+          <article class="roi-card">
+            <div class="roi-icon">🛡️</div>
+            <span class="roi-metric">100% Patient Loyalty</span>
+            <h3>Zero Competitor Leakage</h3>
+            <p>
+              The parent app transforms into your clinic’s name, color, and doctor details. Parents only see your
+              clinic — never another pediatrician in your area.
+            </p>
+          </article>
+
+          <article class="roi-card">
+            <div class="roi-icon">📺</div>
+            <span class="roi-metric">Calm OPD Floor</span>
+            <h3>Waiting TV &amp; Cash/UPI Clarity</h3>
+            <p>
+              Live waiting-room TV queue stops crowding at reception, while your daily Cash &amp; UPI OPD totals stay
+              transparent at the end of every shift.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive "Preview as Your Clinic" Live Sandbox -->
+    <section class="section" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">Interactive Chameleon Branding</div>
+          <h2>See Kiko transform into your own clinic — live right now.</h2>
+          <p>
+            Type your clinic name, pick your brand color, and switch prescription language. Even tap the syrup
+            morning/afternoon/night chips inside the parent app!
+          </p>
+        </div>
+
+        <div class="sandbox-wrap">
+          <div class="sandbox-controls">
+            <div class="field">
+              <label for="sandboxClinic">Your Clinic / Hospital Name</label>
+              <input
+                id="sandboxClinic"
+                type="text"
+                value="Sunrise Children's Hospital"
+                placeholder="e.g. Radhe Children Hospital"
+                maxlength="48"
+              />
+            </div>
+
+            <div class="field">
+              <label for="sandboxDoctor">Lead Pediatrician</label>
+              <input
+                id="sandboxDoctor"
+                type="text"
+                value="Dr. R. Patel · MD Pediatrics"
+                placeholder="e.g. Dr. Mehta · MD Pediatrics"
+                maxlength="48"
+              />
+            </div>
+
+            <div class="field">
+              <label>Clinic Brand Color</label>
+              <div class="swatch-group" role="group" aria-label="Choose clinic color">
+                <button type="button" class="swatch-btn active" data-theme="teal" style="background:#0d9488" title="Clinical Teal"></button>
+                <button type="button" class="swatch-btn" data-theme="blue" style="background:#2563eb" title="Royal Blue"></button>
+                <button type="button" class="swatch-btn" data-theme="coral" style="background:#e11d48" title="Warm Coral"></button>
+                <button type="button" class="swatch-btn" data-theme="forest" style="background:#059669" title="Forest Green"></button>
+                <button type="button" class="swatch-btn" data-theme="plum" style="background:#9333ea" title="Warm Plum"></button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Rx Language</label>
+              <div class="lang-toggle" role="group" aria-label="Choose Rx language">
+                <button type="button" class="lang-btn active" data-lang="gu">ગુજરાતી</button>
+                <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+                <button type="button" class="lang-btn" data-lang="en">English</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sandbox-previews">
+            <!-- Live Bilingual Rx Letterhead Preview -->
+            <div class="rx-preview">
+              <div class="rx-banner">
+                <div>
+                  <div class="rx-clinic-title" id="rxClinicName">Sunrise Children's Hospital</div>
+                  <div class="rx-clinic-sub" id="rxDoctorSub">Dr. R. Patel · MD Pediatrics</div>
+                </div>
+                <span class="rx-badge">Digital Rx · A4 / WhatsApp</span>
+              </div>
+
+              <div class="rx-body">
+                <div class="rx-patient-row">
+                  <div><strong>Patient:</strong> Aarav Shah (4 yrs · Male)</div>
+                  <div><strong>Token:</strong> #14 · OPD Visit</div>
+                </div>
+
+                <div class="rx-vitals">
+                  <span class="vital-chip">Weight: 16.2 kg</span>
+                  <span class="vital-chip">Temp: 100.8°F</span>
+                  <span class="vital-chip">SpO2: 99%</span>
+                </div>
+
+                <div class="rx-med-list">
+                  <div class="rx-med">
+                    <div class="rx-med-head">
+                      <span>1. Syp. Calpol 250mg / 5ml</span>
+                      <span class="rx-med-dose">5 ml · SOS</span>
+                    </div>
+                    <div class="rx-med-note" id="rxMed1Note">
+                      Give 5 ml after food if fever &gt; 100°F · તાવ 100°F થી વધારે હોય તો જમ્યા પછી 5 ml આપવું.
+                    </div>
+                  </div>
+
+                  <div class="rx-med">
+                    <div class="rx-med-head">
+                      <span>2. Syp. Augmentin Duo</span>
+                      <span class="rx-med-dose">4 ml · BD × 5d</span>
+                    </div>
+                    <div class="rx-med-note" id="rxMed2Note">
+                      Give 4 ml twice daily for 5 days · દિવસમાં ૨ વખત (સવારે અને રાત્રે) 4 ml, ૫ દિવસ સુધી.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rx-footer">
+                  <span id="rxFollowUp">Next Review: After 3 days or earlier if fever persists · ફરી બતાવવાનું: ૩ દિવસ પછી.</span>
+                  <strong id="rxFooterClinic">Sunrise Children's Hospital · Invite-Only Parent App</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Branded Parent App Mockup -->
+            <div class="phone-preview-col">
+              <div class="phone-frame">
+                <div class="phone-topbar">
+                  <div class="phone-status">
+                    <span>9:41</span>
+                    <span>Parent App</span>
+                  </div>
+                  <div class="phone-clinic-name" id="phoneClinicName">Sunrise Children's Hospital</div>
+                  <div class="phone-clinic-tagline" id="phoneDoctorLine">Dr. R. Patel · MD Pediatrics · Verified Clinic App</div>
+                </div>
+
+                <div class="phone-content">
+                  <div class="phone-card">
+                    <div class="phone-card-label">Today's Syrup Tracker · Aarav</div>
+                    <div style="font-size:13px;font-weight:700;">Syp. Augmentin Duo · 4 ml</div>
+                    <div style="font-size:11px;color:#64748b;">Tap doses below to try parent tracking:</div>
+                    <div class="dose-row">
+                      <button type="button" class="dose-chip done" data-slot="Morning">✓ Morning</button>
+                      <button type="button" class="dose-chip" data-slot="Afternoon">Afternoon</button>
+                      <button type="button" class="dose-chip" data-slot="Night">Night</button>
+                    </div>
+                  </div>
+
+                  <div class="vaccine-alert">
+                    <strong>💉 IAP Booster Due in 6 Days</strong>
+                    DTaP + IPV 2nd Booster · Tap to confirm clinic slot on WhatsApp.
+                  </div>
+
+                  <div class="phone-card" style="display:flex;justify-content:space-between;align-items:center;">
+                    <div>
+                      <div style="font-size:12px;font-weight:800;">Live OPD Queue</div>
+                      <div style="font-size:11px;color:#64748b;">Now serving Token #12</div>
+                    </div>
+                    <span class="duration-badge">Your Token #14</span>
+                  </div>
+
+                  <div class="phone-footer-note">Zero ads · Zero competing doctors · Clinic-locked</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Real-Screenshot Product Tour -->
+    <section class="section section-soft" id="tour">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">Inside the Real Working Product</div>
+          <h2>Every screen your reception, nurse, doctor &amp; parents actually use.</h2>
+          <p>Explore live screenshots from the Kiko Clinic Web Desk and Parent Companion workflow.</p>
+        </div>
+
+        <div class="tour-tabs" role="tablist" aria-label="Product screens">
+          <button type="button" class="tour-tab active" data-tour="reception">1. Reception &amp; Nurse Vitals</button>
+          <button type="button" class="tour-tab" data-tour="rx">2. 30-Sec Doctor Rx</button>
+          <button type="button" class="tour-tab" data-tour="letterhead">3. Bilingual Letterhead</button>
+          <button type="button" class="tour-tab" data-tour="recalls">4. IAP Vaccine Recalls</button>
+          <button type="button" class="tour-tab" data-tour="tv">5. Waiting-Room TV</button>
+          <button type="button" class="tour-tab" data-tour="qr">6. Parent App QR</button>
+        </div>
+
+        <div class="tour-stage">
+          <div class="tour-image-frame">
+            <img id="tourImg" src="assets/screens/reception.png" alt="Kiko Clinic Desk Screenshot" />
+          </div>
+          <div class="tour-copy">
+            <span class="tour-tag" id="tourTag">Reception &amp; Nurse Desk</span>
+            <h3 id="tourTitle">Zero-Friction Token Queue &amp; Pre-Loaded Nurse Vitals</h3>
+            <p id="tourDesc">
+              Reception registers walk-ins in seconds while your nurse enters Weight, Temperature, and SpO2 before
+              the family steps into your cabin.
+            </p>
+            <ul class="tour-bullets" id="tourBullets">
+              <li>Instant Walk-in &amp; Priority Fever token assignment</li>
+              <li>Weight &amp; Temp ready inside the doctor cabin automatically</li>
+              <li>Daily Cash &amp; UPI collection totals with zero spreadsheet work</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">Doctor Ownership First</div>
+          <h2>How Kiko compares to marketplace apps &amp; paper registers.</h2>
+        </div>
+
+        <div class="compare-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>What Matters to a Pediatrician</th>
+                <th class="kiko-col">Kiko (Pediatric-Only)</th>
+                <th>Marketplace Apps</th>
+                <th>Paper Registers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Shows competing pediatricians to your parents?</strong></td>
+                <td class="kiko-col"><span class="pill-yes">✓ Never (100% your brand)</span></td>
+                <td><span class="pill-no">✕ Yes — lists nearby rivals</span></td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><strong>Pediatric syrup presets &amp; Gujarati/Hindi Rx</strong></td>
+                <td class="kiko-col"><span class="pill-yes">✓ Built-in (30-sec Rx)</span></td>
+                <td>Generic adult templates</td>
+                <td>Manual handwriting</td>
+              </tr>
+              <tr>
+                <td><strong>Automated IAP vaccine booster WhatsApp recalls</strong></td>
+                <td class="kiko-col"><span class="pill-yes">✓ 1-tap clinic recall</span></td>
+                <td>Marketplace-branded alerts</td>
+                <td><span class="pill-no">✕ Missed boosters</span></td>
+              </tr>
+              <tr>
+                <td><strong>Waiting-room Live TV Queue &amp; Cash/UPI totals</strong></td>
+                <td class="kiko-col"><span class="pill-yes">✓ Included out of the box</span></td>
+                <td>Paid add-ons / clunky</td>
+                <td><span class="pill-no">✕ Manual tallying</span></td>
+              </tr>
+              <tr>
+                <td><strong>Strict single-clinic patient data ownership</strong></td>
+                <td class="kiko-col"><span class="pill-yes">✓ Clinic-isolated in India</span></td>
+                <td>Shared marketplace network</td>
+                <td>Risk of loss / damage</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Go-Live -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="section-label">Zero Hardware Hassle</div>
+          <h2>Go live in your OPD in under 15 minutes.</h2>
+          <p>Runs on your existing reception laptop, doctor tablet or PC, and any waiting-room Smart TV.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Customize to Your Clinic</h3>
+            <p>We configure your hospital name, brand colors, doctor letterhead, and your favorite pediatric syrup list.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Place Your Reception QR Stand</h3>
+            <p>Parents scan once at the desk. Their app locks exclusively to your clinic — invite-only, zero clutter.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Run Faster OPDs &amp; Auto Recalls</h3>
+            <p>Your staff handles tokens &amp; vitals, you finish Rx in 30 seconds, and IAP booster reminders bring families back.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book a 5-Min Live Demo CTA -->
+    <section class="section" id="book-demo">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <div class="eyebrow" style="background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.22);color:#ccfbf1;">
+              Non-Binding 5-Minute Live Walkthrough
+            </div>
+            <h2>See Kiko running with your own clinic’s name before deciding anything.</h2>
+            <p>
+              We visit Ahmedabad pediatric clinics right after morning or evening OPD — or show a quick 5-minute
+              screen share anywhere in India — pre-loaded with your exact clinic name and letterhead.
+            </p>
+            <ul class="cta-promises">
+              <li>✓ 100% tailored live preview with your clinic name &amp; color</li>
+              <li>✓ Zero setup disruption to your running OPD</li>
+              <li>✓ Works on existing clinic laptop, printer, and Smart TV</li>
+            </ul>
+          </div>
+
+          <div class="cta-form-card">
+            <h3>Request a 5-Min Clinic Demo</h3>
+            <p class="cta-form-sub">Fill 4 quick fields — opens directly in WhatsApp with no long signup forms.</p>
+
+            <form id="demoForm" class="form-grid">
+              <div class="field">
+                <label for="reqDoctor">Doctor Name</label>
+                <input id="reqDoctor" type="text" placeholder="e.g. Dr. Patel" required />
+              </div>
+
+              <div class="field">
+                <label for="reqClinic">Clinic / Children's Hospital Name</label>
+                <input id="reqClinic" type="text" placeholder="e.g. Balaji Children Hospital" required />
+              </div>
+
+              <div class="field">
+                <label for="reqArea">Area / City</label>
+                <input id="reqArea" type="text" placeholder="e.g. Bopal, Ahmedabad" required />
+              </div>
+
+              <div class="field">
+                <label for="reqSlot">Preferred 5-Min Slot</label>
+                <select id="reqSlot">
+                  <option>After Morning OPD (1:30 – 3:30 PM)</option>
+                  <option>After Evening OPD (8:30 – 9:30 PM)</option>
+                  <option>Quick WhatsApp Video Call</option>
+                </select>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-whatsapp" style="flex:1;">Book via WhatsApp →</button>
+                <button type="button" id="copyRequestBtn" class="btn btn-secondary">Copy Text</button>
+              </div>
+              <div class="form-status" id="formStatus" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-lockup">
+        <span class="brand-mark" style="width:30px;height:30px;font-size:15px;border-radius:9px;">K</span>
+        <strong>Kiko</strong>
+        <span>· Pediatric OPD Clinic Desk &amp; Branded Parent App</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#preview">Live Preview</a>
+        <a href="#tour">Product Tour</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
